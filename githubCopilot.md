@@ -36,7 +36,7 @@ Install latest VSCode IDE. Add Github Copilot Chat as an extension by Github.
   Generate output
   ```
 - To create an instruction file use : /create-instructions followed by the guidelines as your prompt
-  This will generate a file-name.instructions.md under .github/Instructions folder.
+  This will generate a file-name.instructions.md under .github/instructions folder.
 - Types of instructions:
   - specific instructions : are added inside .github/instructions folder. They are applicable to certain files.
   - repository instructions : are added directly inside .guthub folder. They are global instructions applicable to the complete repository.
@@ -61,7 +61,7 @@ Don't modify the code.
 
 - Instead of repeating this prompt for every API review, Example: create a prompt file using /create-prompt
   with data in how to do API review.
-- This will generate file-name.prompt.md under .github/Prompts folder.
+- This will generate file-name.prompt.md under .github/prompts folder.
 - Call it in the chat like this: /file-name.prompt and add the file that needs to be reviewed. Say Review this file.
 
 ### Github Copilot skills?
@@ -88,7 +88,7 @@ _Note: check awesom-github repo for exisitng skills_
   Verify
   Create a PR
   ```
-- This will generate agent.md under .github/Agents/folder-name.
+- This will generate agent.md under .github/agents/folder-name.
 - Select this agent and give your prompt.
 
 ### Github MCP?
@@ -110,6 +110,15 @@ Tools used
   |            ---- do security check
 Session stops  ---- run tests 
 ```
+- Common usecases of hooks:
+  - Security and guardrails : Block dangerous actions or protect sensitive files.
+  - Validation : Automatically run tests, formatters, static analysis.
+  - Logging and auditing : track copilots actions and usage.
+  - Automation : Triger scripts when an event occurs.
+  - Error handling : Automatically react to agent errors.
+  - Clean up : when a session ends, remove temp files/resources.
+  - Notifications : trigger alerts or external workflows after specific events.
+
 
 
 
